@@ -2,7 +2,25 @@
 
 Lê a conversa exportada de um grupo do WhatsApp, reconhece os comprovantes e lança as despesas na planilha mensal. O que não dá para confirmar fica em vermelho, com um comentário explicando a dúvida.
 
-Foi feita para uma transportadora que recebia os comprovantes no grupo e digitava tudo à mão. Esta é a versão pública: nomes, placas, valores, contas e fornecedores reais foram retirados, e as regras da empresa passaram para um arquivo de configuração. Os dados do exemplo são fictícios.
+## O problema
+
+Em uma transportadora, os motoristas informavam os gastos em um grupo do WhatsApp. Uma pessoa lia mensagem por mensagem e digitava tudo na planilha, um trabalho que levava dias ou até semanas.
+
+## O resultado
+
+São mais de 50 lançamentos por mês, entre abastecimento, peças, consertos, acessórios e borracharia. A automação lê a conversa exportada e preenche a planilha em poucos minutos. Menos de 5 lançamentos por mês costumam ficar em vermelho, às vezes só 1, para uma pessoa conferir. Está em uso na empresa.
+
+## Como usei IA
+
+Identifiquei o problema, defini o que a automação precisava entregar e pedi à IA que a construísse. A solução técnica foi proposta e programada por ela.
+
+**O que não funcionou de primeira:** às vezes a automação não reconhecia do que se tratava o lançamento. Em outras, o próprio motorista mandava só o valor, sem dizer com o que gastou.
+
+**Como resolvi:** nesses casos a informação não estava clara ou nem existia, então pedi que a célula ficasse em vermelho para correção manual. A automação cuida do volume, e uma pessoa decide os casos duvidosos.
+
+## Sobre esta versão
+
+Esta é a versão pública: nomes, placas, valores, contas e fornecedores reais foram retirados, e as regras da empresa passaram para um arquivo de configuração. Os dados do exemplo são fictícios.
 
 ## O que faz
 
