@@ -1,0 +1,10 @@
+{
+  "pagantes": ["EMPRESA", "SÓCIO A", "SÓCIO B"],
+  "autores": {"Sócio A": "SÓCIO A", "Sócio B": "SÓCIO B"},
+  "titulares": {"TRANSPORTADORA EXEMPLO": "EMPRESA", "FULANO DE TAL": "SÓCIO A"},
+  "titulares_ambiguos": ["CONTA COMPARTILHADA"],
+  "motoristas": ["CARLOS", "JOÃO"],
+  "alias_motoristas": {"JOAO": "JOÃO"},
+  "placa_atual": {"AAA0000": "AAA0A00"},
+  "fornecedores": {"AUTO PECAS EXEMPLO": "PEÇAS EXEMPLO"}
+}

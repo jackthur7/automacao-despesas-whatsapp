@@ -1,0 +1,10 @@
+# Dados reais nunca entram no repositório
+*.zip
+*.xlsx
+*.controle.json
+*.ocr_cache.json
+config.json
+_chat.txt
+__pycache__/
+.venv/
+.DS_Store
